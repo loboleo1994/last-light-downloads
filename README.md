@@ -2,7 +2,7 @@
 
 A free test version for friends, for Windows 10 and 11 (64-bit).
 
-**[Download the launcher](https://github.com/loboleo1994/last-light-downloads/releases/latest/download/LastLightLauncher.exe)**
+**[Download the launcher](https://github.com/loboleo1994/last-light-downloads/releases/download/2026-12-26-1830-2ae3cb2/LastLightLauncher.exe)**
 
 1. Open `LastLightLauncher.exe` and click **Install**. It makes a shortcut on your desktop.
 2. From then on, start the game with that shortcut. It fetches updates by itself.
